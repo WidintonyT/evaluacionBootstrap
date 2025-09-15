@@ -1,0 +1,108 @@
+
+body {
+    background-color: #1c1c25;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+a {
+    text-decoration: none;
+}
+
+.navbar, .card-body {
+    background-color: transparent;
+}
+
+.navbar .nav-link {
+    color: white;
+    margin: 0 10px;
+    font-weight: lighter;
+}
+
+.navbar .nav-link.active,
+
+
+.btn-purple {
+    background-color: #9b59b6;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+}
+
+
+.btn-learn {
+    color: #dadada;
+    text-transform: uppercase;
+    padding: 10px 0;
+    display: inline-block;
+    transition: color 0.3s ease;
+}
+
+
+.card {
+    background-color:transparent;
+    color: white;
+    border-radius: 10px;
+}
+
+.card .card-title {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.card .card-text {
+    font-size: 15px;
+    color: #dadada;
+}
+
+.purple-section {
+    background-color: #9b59b6;
+    color: white;
+}
+
+.purple-section .card {
+    background-color: transparent;
+    border: none;
+    color: white;
+}
+
+.purple-section .card i {
+    font-size: 30px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.purple-section .card-title {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.purple-section .card-text {
+    font-size: 0.95rem;
+    color: #dadada;
+}
+
+
+
+.text-footer {
+  color:#9b59b6;
+  font-weight: bold;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.icon-footer {
+  width: 24px;
+  height: 24px;
+  
+}
+.texfooter{
+ color: antiquewhite;
+}
+
+
+
+
